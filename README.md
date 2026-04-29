@@ -9,7 +9,7 @@
 - 🤖 Focused on Machine Learning & Deep Learning  
 - 🧠 Built Violence Detection using Swin Transformer  
 - ⚡ Currently learning MERN stack & backend development  
-- 🎯 Goal: AI Engineer / Python Developer role  
+- 🎯 Role : AI Engineer / Python Developer role  
 
 ---
 
@@ -17,8 +17,7 @@
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python)
-![C](https://img.shields.io/badge/C-grey?style=for-the-badge)
-![Java](https://img.shields.io/badge/Java-red?style=for-the-badge)
+
 
 ### ML / DL
 ![PyTorch](https://img.shields.io/badge/PyTorch-orange?style=for-the-badge&logo=pytorch)
@@ -52,5 +51,5 @@
 
 ## 📫 Contact
 
-- 📧 Email: yourmail@gmail.com  
-- 💼 LinkedIn: https://linkedin.com/in/YOUR_ID  
+- 📧 Email:   
+- 💼 LinkedIn:   
