@@ -1,16 +1,17 @@
-# Hi, I'm Sabari 👋
+# Hi, I'm Sabari 👋  
 
-![Typing](https://readme-typing-svg.herokuapp.com?color=00F700&speed=40&lines=AI+Engineer;Python+Developer;FastAPI+Builder;Open+to+Work)
+![Typing](https://readme-typing-svg.herokuapp.com?color=00F700&speed=40&lines=AI+Engineer;Python+Developer;Machine+Learning+Enthusiast;Open+to+Work)
 
 ## 🚀 About Me
 
 - 🎓 M.Tech in Artificial Intelligence Engineering  
+- 👨‍🏫 Worked as Assistant Professor (4 months) – taught Operating Systems  
 - 🤖 Focused on Machine Learning & Deep Learning  
 - 🧠 Built Violence Detection using Swin Transformer  
-- ⚡ Currently learning MERN stack & backend systems  
-- 🎯 Goal: AI Engineer / Python Developer role
+- ⚡ Currently learning MERN stack & backend development  
+- 🎯 Goal: AI Engineer / Python Developer role  
 
-- ## 🧠 Skills
+---
 
 ## 🧠 Tech Stack
 
@@ -23,35 +24,33 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-orange?style=for-the-badge&logo=pytorch)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-yellow?style=for-the-badge)
 
-### Backend
-![FastAPI](https://img.shields.io/badge/FastAPI-green?style=for-the-badge&logo=fastapi)
-
 ### Frontend (Learning)
 ![React](https://img.shields.io/badge/React-blue?style=for-the-badge&logo=react)
-## 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Sabarivasan-N&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sabarivasan-N&layout=compact)
+---
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sabarivasan-N&show_icons=true&theme=radical" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sabarivasan-N&layout=compact" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Sai-sabari-vasan&show_icons=true&theme=radical" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sai-sabari-vasan&layout=compact" height="160"/>
 </p>
+
+---
 
 ## 🔥 Featured Project
 
-### Violence Detection System
-- 🎯 Built using Swin Transformer (Deep Learning)
-- 📊 Achieved 92% validation accuracy
-- ⚙️ Keyframe extraction using MobileNetV3 + K-Medoids
-- 🚀 FastAPI integration for real-time prediction (in progress)
+### 🔴 Violence Detection System
+- 🎯 Built using Swin Transformer (Deep Learning)  
+- 📊 Achieved **92% validation accuracy**  
+- ⚙️ Keyframe extraction using MobileNetV3 + K-Medoids  
+- 🧠 Custom dataset with real-world scenarios  
 
 👉 [View Project](https://github.com/YOUR_PROJECT_LINK)
 
+---
+
 ## 📫 Contact
 
-- 📧 Email:
-- 💼 LinkedIn: 
+- 📧 Email: yourmail@gmail.com  
+- 💼 LinkedIn: https://linkedin.com/in/YOUR_ID  
