@@ -5,7 +5,7 @@
 ## 🚀 About Me
 
 - 🎓 M.Tech in Artificial Intelligence Engineering  
-- 👨‍🏫 Worked as Assistant Professor (4 months) – taught Operating Systems  
+- 👨‍🏫 Working as Assistant Professor (4 months) – taught Operating Systems  
 - 🤖 Focused on Machine Learning & Deep Learning  
 - 🧠 Built Violence Detection using Swin Transformer  
 - ⚡ Currently learning MERN stack & backend development  
@@ -45,7 +45,7 @@
 - ⚙️ Keyframe extraction using MobileNetV3 + K-Medoids  
 - 🧠 Custom dataset with real-world scenarios  
 
-👉 [View Project](https://github.com/YOUR_PROJECT_LINK)
+👉 [View Project](Sai-sabari-vasan/Sabarivasan-N-Sabarivasan-N)
 
 ---
 
